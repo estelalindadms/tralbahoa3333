@@ -1,0 +1,340 @@
+.participate {
+  --caderno-lapis: #513655;
+  --caderno-linhas: #52779421;
+  --caderno-creme: #fff7e7;
+  --caderno-borda: #a88d83;
+}
+
+.participate .participate-layout {
+  gap: clamp(2rem, 5.2vw, 5.7rem);
+  grid-template-columns: minmax(0, .82fr) minmax(0, 1.18fr);
+}
+
+.participate .participate-copy h2.paper-heading {
+  font-size: clamp(2.24rem, 3.8vw, 3.6rem);
+}
+
+.caderno-fluxo {
+  display: grid;
+  gap: .86rem;
+  max-width: 36rem;
+  margin: 1.6rem 0 0;
+  padding-left: 1.7rem;
+  color: #48354a;
+}
+
+.caderno-fluxo li { padding-left: .44rem; line-height: 1.45; }
+
+.caderno-fluxo li::marker {
+  color: var(--caderno-lapis);
+  font: 800 1.03rem var(--typewriter);
+}
+
+.caderno-fluxo strong {
+  display: block;
+  margin-bottom: .16rem;
+  color: #442b48;
+  font: 750 1.16rem/1.2 var(--serif);
+}
+
+.caderno-fluxo p { max-width: 39ch; margin: 0; }
+
+.caderno-voz {
+  position: relative;
+  max-width: 34rem;
+  margin-top: 1.75rem;
+  padding: 1rem 1.15rem 1.1rem;
+  border: 1px solid #a98b75;
+  border-inline-start: .27rem solid #795e7e;
+  background: url('midia/grao.png'), #ead1b0;
+  box-shadow: .17rem .21rem 0 #95738d65;
+}
+
+.caderno-voz h3 {
+  margin: .24rem 0 .44rem;
+  color: #53374e;
+  font: 750 clamp(1.18rem, 2vw, 1.56rem)/1.15 var(--serif);
+}
+
+.caderno-voz p { color: #573d3d; }
+
+.participate .notebook {
+  min-width: 0;
+  padding: clamp(1.25rem, 2.75vw, 2.35rem) clamp(.94rem, 2.75vw, 2.35rem) clamp(1.2rem, 2.75vw, 2.3rem) clamp(1.32rem, 3.25vw, 3.05rem);
+  border-color: #b29a86;
+  border-inline-start: .4rem solid #9c7899;
+  background:
+    linear-gradient(90deg, transparent 0 .56rem, #b2677b50 .56rem .62rem, transparent .62rem),
+    repeating-linear-gradient(transparent 0 1.58rem, var(--caderno-linhas) 1.58rem 1.64rem),
+    url('midia/grao.png'),
+    var(--caderno-creme);
+  box-shadow: 2px 5px 0 -1px #e1cbb1, 2px 7px 0 -1px #a8898d, 3px 15px 24px #563c543f;
+}
+
+.caderno-topo {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: .2rem .65rem;
+}
+
+.caderno-topo > div { min-width: 0; }
+
+.notebook .caderno-topo h3 {
+  margin: .38rem 0 .18rem;
+  font-size: clamp(1.46rem, 2.7vw, 2.4rem);
+}
+
+#nova-lembranca {
+  min-height: 2.75rem;
+  padding: .4rem .64rem;
+  border: 1px solid #8e648c;
+  border-radius: .15rem;
+  background: #eadcec;
+  color: #492d4a;
+  font-size: .89rem;
+  font-weight: 740;
+  line-height: 1.15;
+}
+
+#nova-lembranca:hover { background-color: #dfc9e3; }
+
+.participate .prompt-choices {
+  gap: .43rem;
+  margin: 1rem 0 .7rem;
+}
+
+.participate .prompt-choices button {
+  min-height: 2.75rem;
+  padding: .44rem .69rem;
+  border-color: #967f84;
+  background-color: #fffaee;
+  color: #4e354b;
+}
+
+.participate .prompt-choices button:hover { background-color: #f4e3ee; }
+
+.participate .prompt-choices button[aria-pressed='true'] {
+  border-color: #664565;
+  background: #6d4a70;
+  color: #fff6ec;
+}
+
+.participate .notebook-prompt {
+  display: flex;
+  align-items: center;
+  min-height: 4.2rem;
+  margin: .65rem 0 .32rem;
+  padding: .74rem .85rem;
+  border: 1px solid #90a5b7;
+  border-inline-start: .26rem solid #58748f;
+  background: url('midia/grao.png'), #e5eef0;
+  color: #294b6a;
+  font: italic 1.2rem/1.31 var(--serif);
+}
+
+.caderno-pergunta-acoes,
+.caderno-voz-acoes,
+.caderno-foto-acoes,
+.caderno-card-acoes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .18rem .85rem;
+}
+
+.caderno-voz-acoes { margin-top: .66rem; }
+
+.caderno-voz-acoes a:not([hidden]) {
+  display: inline-flex;
+  align-items: center;
+}
+
+.caderno-pergunta-acoes button,
+.caderno-voz-acoes a,
+.caderno-foto-acoes button,
+.caderno-foto-preview button,
+.caderno-card-acoes button,
+.caderno-guardadas button,
+.participate .notebook-actions button {
+  min-height: 2.75rem;
+  font-size: .89rem;
+  line-height: 1.17;
+}
+
+.caderno-pergunta-acoes button,
+.caderno-foto-acoes button,
+.caderno-card-acoes button { max-width: 100%; overflow-wrap: anywhere; text-align: start; }
+
+.caderno-dados {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .8rem .88rem;
+  margin: 1rem 0 .85rem;
+}
+
+.caderno-dados > * { min-width: 0; }
+
+.caderno-etiqueta { color: #705866; font-size: .82em; font-weight: 400; }
+
+.participate .notebook input:not([type='file']),
+.participate .notebook textarea {
+  display: block;
+  width: 100%;
+  min-height: 2.75rem;
+  padding: .49rem .63rem;
+  border: 1px solid #a48683;
+  border-radius: .15rem;
+  background: #fffaf0;
+  color: var(--ink);
+  font: inherit;
+}
+
+.participate .notebook textarea { min-height: 7.4rem; resize: vertical; }
+.participate .notebook input::placeholder { color: #715b58; }
+
+.caderno-foto {
+  min-width: 0;
+  margin: .95rem 0 0;
+  padding: .72rem .83rem;
+  border: 1px dashed #9e7e90;
+  background: url('midia/grao.png'), #f6e8e7;
+  color: #4e334d;
+}
+
+.notebook .caderno-foto label { margin-bottom: .35rem; }
+
+.caderno-foto input[type='file'] {
+  display: block;
+  width: 100%;
+  min-height: 2.75rem;
+  max-width: 100%;
+  border-radius: .17rem;
+  color: #563c51;
+  font: 400 .88rem/1.2 var(--sans);
+}
+
+.caderno-foto input[type='file']::file-selector-button {
+  min-height: 2.75rem;
+  margin-inline-end: .6rem;
+  padding: .38rem .64rem;
+  border: 1px solid #8d6986;
+  border-radius: .13rem;
+  background: #e5d5e8;
+  color: #492f48;
+  font: 730 .87rem/1.2 var(--sans);
+  cursor: pointer;
+}
+
+.caderno-foto input[type='file']::file-selector-button:hover { background-color: #dbc2e0; }
+
+.caderno-foto:has(.caderno-foto-preview:not([hidden])) input[type='file'] { font-size: 0; }
+
+.caderno-foto-preview:not([hidden]) {
+  margin-top: .7rem;
+  padding: .36rem;
+  border: 1px solid #d4b89c;
+  background: #fffcf0;
+}
+
+.caderno-foto-preview img, img.caderno-foto-preview {
+  width: min(100%, 15rem);
+  max-height: 11rem;
+  object-fit: contain;
+  background-color: #e2ccba;
+}
+
+.caderno-foto-preview figure { margin: 0; }
+.caderno-foto-preview figcaption { padding-inline: .22rem; }
+
+.participate .notebook-actions {
+  gap: .38rem .9rem;
+  margin-top: .9rem;
+}
+
+.participate .notebook-status {
+  max-width: 62ch;
+  margin-top: .6rem;
+  color: #64495c;
+  font-size: .9rem;
+}
+
+.caderno-guardadas {
+  min-width: 0;
+  margin-top: clamp(1.8rem, 4.8vw, 3.9rem);
+  padding-top: clamp(1rem, 3vw, 1.7rem);
+  border-top: 1px solid #977999;
+}
+
+.participate-layout > .caderno-guardadas {
+  grid-column: 1 / -1;
+  margin-top: 0;
+}
+
+.caderno-guardadas h3, .caderno-guardadas h4 {
+  margin: .32rem 0 .52rem;
+  color: #513655;
+  font: 750 clamp(1.42rem, 2.75vw, 2.3rem)/1.12 var(--serif);
+}
+
+.caderno-guardadas > p { color: #523b52; }
+
+.caderno-lista {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  align-items: start;
+  gap: .95rem;
+  margin: .8rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.caderno-lista[hidden] { display: none; }
+
+.caderno-card,
+.caderno-lista > li {
+  min-width: 0;
+  padding: .85rem .95rem .68rem;
+  border: 1px solid #a18a83;
+  background: url('midia/grao.png'), #f8ebd4;
+  box-shadow: .14rem .18rem 0 #986e935e;
+  color: #4d3545;
+  overflow-wrap: anywhere;
+}
+
+.caderno-card-titulo, .caderno-card h4, .caderno-card h5,
+.caderno-lista > li h4, .caderno-lista > li h5 {
+  margin: 0 0 .28rem;
+  font: 750 1.22rem/1.19 var(--serif);
+}
+
+.caderno-card-meta {
+  color: #644956;
+  font: 400 .88rem/1.35 var(--sans);
+}
+
+.caderno-card img, .caderno-lista img {
+  width: 100%;
+  max-height: 11.5rem;
+  margin-top: .5rem;
+  object-fit: contain;
+  background: #e5d3be;
+}
+
+.caderno-card-acoes { margin-top: .32rem; }
+
+@media (max-width: 760px) {
+  .participate .participate-layout { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 30rem) {
+  .caderno-dados { grid-template-columns: minmax(0, 1fr); }
+  .caderno-voz { padding-inline: .8rem; }
+  .caderno-foto { padding-inline: .63rem; }
+  .caderno-pergunta-acoes, .caderno-voz-acoes, .caderno-card-acoes { column-gap: .65rem; }
+}
+
+@media (max-width: 22rem) {
+  .caderno-foto input[type='file'] { font-size: 0; }
+}

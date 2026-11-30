@@ -1,0 +1,94 @@
+.redes {
+  border-block: 1px solid #9b818f;
+  background:
+    url('midia/grao.png'),
+    linear-gradient(143deg, #d4ccd8 0 48%, transparent 48.2%),
+    #c9b6bc;
+}
+
+.redes-abertura {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0 2rem;
+  margin-bottom: clamp(2rem, 5vw, 4.25rem);
+}
+
+.redes-abertura h2 { max-width: 8em; }
+
+.redes-perfis {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .9rem;
+}
+
+.rede-perfil {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: .08rem .85rem;
+  align-items: center;
+  padding: .62rem .88rem;
+  border: 1px dashed #a06b7a;
+  background: url('midia/grao.png'), #f0d2b5;
+  color: #562735;
+  text-decoration: none;
+  box-shadow: .2rem .24rem 0 #77565c40;
+  transform: rotate(-2deg);
+}
+
+.rede-perfil--youtube {
+  border-color: #74867e;
+  background-color: #d3dcc2;
+  color: #30483b;
+  transform: rotate(2deg);
+}
+
+.rede-perfil:hover strong { text-decoration: underline; text-underline-offset: .22em; }
+.rede-perfil strong { grid-area: 1 / 1; font: 700 1.18rem/1.15 var(--serif); }
+.rede-perfil span:not(.rede-seta) { grid-area: 2 / 1; font-size: .85rem; }
+.rede-seta { grid-area: 1 / 2 / span 2; font-size: 1.25rem; }
+
+.redes-recortes {
+  display: grid;
+  grid-template-columns: minmax(0, .72fr) minmax(0, 1.28fr);
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: start;
+}
+
+.rede-recorte {
+  position: relative;
+  padding: clamp(1rem, 2.5vw, 2rem);
+  border: 1px solid #95796f;
+  background: url('midia/grao.png'), #f0dbb5;
+  box-shadow: .3rem .37rem 0 #7b5e625c, 0 .65rem 1.35rem #5d424b25;
+}
+
+.rede-recorte--podcast { background-color: #d8e0cb; }
+.rede-fita { width: 5.75rem; right: 1.4rem; top: -.68rem; transform: rotate(7deg); }
+.rede-recorte--podcast .rede-fita { left: 1.4rem; right: auto; transform: rotate(-6deg); }
+.rede-etiqueta { color: #713d4d; }
+.rede-recorte--podcast .rede-etiqueta { color: #46624d; }
+.rede-etiqueta span { white-space: nowrap; }
+.rede-recorte h3 { margin: .38rem 0 .6rem; font: 700 clamp(1.64rem, 3.2vw, 2.66rem)/1.1 var(--serif); }
+.rede-sinopse { margin-bottom: 1.12rem; color: #4e3c35; }
+
+.redes-video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  margin-inline: auto;
+  background: #2e2530;
+  box-shadow: 0 0 0 .26rem #342834, 0 .38rem .84rem #3e2c374a;
+}
+
+.redes-video--vertical { width: min(100%, 14rem); aspect-ratio: 9 / 16; }
+
+@media (max-width: 760px) {
+  .redes-abertura h2 { max-width: 100%; }
+  .redes-recortes { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 410px) {
+  .redes-perfis { grid-template-columns: minmax(0, 1fr); }
+}

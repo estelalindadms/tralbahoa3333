@@ -1,0 +1,275 @@
+.toca-fitas {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  gap: .48rem;
+  width: min(100%, 25rem);
+  margin: .88rem 0 .72rem;
+  padding: clamp(.57rem, 1.48vw, 1rem);
+  border: 1px solid #393932;
+  border-radius: .68rem .68rem .59rem .59rem;
+  background:
+    linear-gradient(149deg, #e9e2b429, transparent 36% 69%, #171b1d72),
+    url('midia/grao.png'),
+    #6b7060;
+  box-shadow:
+    inset 0 1px 2px #ece4ba85,
+    inset -.13rem -.18rem .13rem #252926ad,
+    .12rem .23rem 0 #403c32,
+    .2rem .46rem .74rem #392b2d51;
+  color: #fdf1d4;
+}
+
+.toca-fitas-painel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .45rem;
+  min-width: 0;
+  padding: .38rem .55rem;
+  border: 1px solid #4b4d42;
+  border-radius: .25rem;
+  background: linear-gradient(110deg, #222725, #31362e);
+  box-shadow: inset 0 1px #141917, 0 1px #d1cba84f;
+}
+
+.toca-fitas-luz {
+  display: inline-flex;
+  align-items: center;
+  gap: .41rem;
+  color: #e1bfad;
+  font: 700 .74rem/1 var(--typewriter);
+  letter-spacing: .09em;
+}
+
+.toca-fitas-luz::before {
+  width: .63rem;
+  aspect-ratio: 1;
+  border: 1px solid #3c2729;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #ad7b70, #73514c 49%, #492e2d 67%);
+  box-shadow: 0 0 0 1px #a58e8054;
+  content: '';
+}
+
+.toca-fitas[data-estado='gravando'] .toca-fitas-luz { color: #ffe1d4; }
+
+.toca-fitas[data-estado='gravando'] .toca-fitas-luz::before {
+  border-color: #a83535;
+  background: radial-gradient(circle at 36% 35%, #fff4cd 0 14%, #ff8368 40%, #e52b3e 72%);
+  box-shadow: 0 0 .48rem .08rem #f83a397d;
+}
+
+.toca-fitas-contador {
+  min-width: 5.2ch;
+  padding: .14rem .29rem;
+  border: 1px solid #383e36;
+  border-radius: .13rem;
+  background: #aab39a;
+  box-shadow: inset 0 1px 2px #343e36a3;
+  color: #26372b;
+  text-align: center;
+  font: 770 1rem/1.2 var(--typewriter);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: .08em;
+}
+
+.toca-fitas-janela {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  padding: clamp(.48rem, 1.7vw, .9rem) .79rem;
+  overflow: hidden;
+  border: 1px solid #202426;
+  border-radius: .37rem;
+  background: linear-gradient(160deg, #474844, #292b26 38% 83%, #202220);
+  box-shadow: inset 0 0 0 2px #9b978049, inset 0 .21rem .45rem #141616ae, 0 1px #c6c5a86b;
+}
+
+.toca-fitas-janela::after {
+  position: absolute;
+  inset: .15rem;
+  border: 1px solid #d8ccad30;
+  border-radius: inherit;
+  background: linear-gradient(139deg, #fff5db16 0 23%, transparent 23% 68%, #b3bfb817 68% 74%, #f0e9cf0b 74%);
+  pointer-events: none;
+  content: '';
+}
+
+.fita-cassete {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  gap: .28rem;
+  width: min(100%, 15.2rem);
+  aspect-ratio: 1.67;
+  padding: .51rem .77rem .5rem;
+  border: 1px solid #161a1a;
+  border-radius: .3rem;
+  background:
+    radial-gradient(circle at .38rem .34rem, #c7bfaa 0 1px, #302f2b 2px, transparent 2.8px),
+    radial-gradient(circle at calc(100% - .38rem) .34rem, #c7bfaa 0 1px, #302f2b 2px, transparent 2.8px),
+    radial-gradient(circle at .38rem calc(100% - .34rem), #c7bfaa 0 1px, #302f2b 2px, transparent 2.8px),
+    radial-gradient(circle at calc(100% - .38rem) calc(100% - .34rem), #c7bfaa 0 1px, #302f2b 2px, transparent 2.8px),
+    repeating-linear-gradient(0deg, #ffffff0e 0 1px, transparent 1px 3px),
+    #2c302e;
+  box-shadow: inset 0 1px #c7c9ac5c, 0 .29rem .4rem #1619179e;
+}
+
+.fita-cassete::before {
+  position: absolute;
+  inset: auto 20% 0;
+  height: 18%;
+  background:
+    radial-gradient(ellipse at 23% 69%, #151715 0 13%, transparent 15%),
+    radial-gradient(ellipse at 77% 69%, #151715 0 13%, transparent 15%),
+    linear-gradient(#8e8d7e6e, transparent 15%),
+    #53534a;
+  clip-path: polygon(12% 0, 88% 0, 100% 100%, 0 100%);
+  content: '';
+}
+
+.fita-etiqueta {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  min-height: 1.74rem;
+  padding: .14rem .28rem;
+  border: 1px solid #948360;
+  border-radius: .13rem .13rem .06rem .06rem;
+  background:
+    linear-gradient(transparent 82%, #9a5448 82% 90%, #735353 90% 97%, transparent 97%),
+    url('midia/grao.png'),
+    #f0dcb0;
+  color: #45333a;
+  text-align: center;
+  font: italic 700 clamp(.77rem, 1.7vw, .99rem)/1.18 var(--serif-italic);
+}
+
+.fita-miolo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .26rem;
+  width: min(78%, 8rem);
+  padding: .2rem .24rem;
+  border: 1px solid #161b1b;
+  border-radius: .75rem;
+  background:
+    linear-gradient(0deg, #282522 0 16%, #8f7c50 18% 25%, #282522 27% 71%, #aa8d65 73% 84%, #2d2823 85%);
+  box-shadow: inset 0 0 0 2px #cbc1a257;
+}
+
+.fita-bobina {
+  display: block;
+  width: min(47%, 2.23rem);
+  aspect-ratio: 1;
+  flex: none;
+  border: 1px solid #262923;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle, #474234 0 18%, transparent 20% 45%, #7f755a 46% 50%, #d7c69c 53% 70%, #574b3d 73%),
+    conic-gradient(from 8deg, #b1a181 0 30deg, #3f3b34 31deg 67deg, #d7ca9d 70deg 115deg, #5e5747 117deg 149deg, #b5a183 152deg 209deg, #3e3b33 213deg 257deg, #dcd1a6 260deg 308deg, #5d5645 311deg 355deg, #b1a181 356deg);
+  box-shadow: 0 0 0 1px #171a17, .08rem .08rem .17rem #151613b8;
+  animation: fita-bobina-gira 1.5s linear infinite paused;
+}
+
+.fita-bobina + .fita-bobina { animation-duration: 1.22s; }
+
+.toca-fitas:is([data-estado='gravando'], [data-estado='reproduzindo']) .fita-bobina {
+  animation-play-state: running;
+}
+
+@keyframes fita-bobina-gira {
+  to { transform: rotate(1turn); }
+}
+
+.toca-fitas-saida {
+  height: .78rem;
+  margin-inline: .31rem;
+  border-block: 1px solid #d6d3a83d;
+  border-radius: .19rem;
+  background:
+    radial-gradient(circle, #202522 0 1px, transparent 1.25px) 0 0 / 4px 4px,
+    #666a59;
+}
+
+.toca-fitas-botoes {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .31rem;
+}
+
+.caderno-voz .toca-fitas-botao {
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: .29rem;
+  min-width: 0;
+  min-height: 3.15rem;
+  padding: .32rem .19rem;
+  border: 1px solid #161d1c;
+  border-radius: .23rem;
+  background: linear-gradient(#414743 0%, #242a28 89%);
+  box-shadow: inset 0 1px #c1c3aa65, 0 .14rem #2e302a;
+  color: #fff1d6;
+  font: 750 .81rem/1.16 var(--sans);
+  overflow-wrap: anywhere;
+}
+
+.caderno-voz .toca-fitas-botao:hover:not(:disabled) {
+  background: linear-gradient(#555c50, #343e34);
+}
+
+.caderno-voz .toca-fitas-botao:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: inset 0 1px #b4b6a35e;
+}
+
+.caderno-voz .toca-fitas-botao:disabled {
+  border-color: #4c5047;
+  background: #555a50;
+  box-shadow: inset 0 1px #c1c3aa2f;
+  color: #d8d2b9;
+  cursor: default;
+}
+
+.toca-fitas-botao:focus-visible {
+  outline: 2px solid #ffe4a9;
+  outline-offset: 2px;
+}
+
+.toca-fitas-icone {
+  display: block;
+  width: .61rem;
+  aspect-ratio: 1;
+  background: currentColor;
+}
+
+.toca-fitas-botao--gravar .toca-fitas-icone {
+  border-radius: 50%;
+  background: #f28177;
+}
+
+.toca-fitas-botao--gravar:disabled .toca-fitas-icone { background: #dc9e93; }
+
+.toca-fitas-botao--ouvir .toca-fitas-icone {
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
+}
+
+.toca-fitas[data-estado='reproduzindo'] .toca-fitas-botao--ouvir .toca-fitas-icone {
+  background: linear-gradient(90deg, currentColor 0 33%, transparent 33% 66%, currentColor 66%);
+  clip-path: none;
+}
+
+@media (max-width: 24rem) {
+  .toca-fitas-janela { padding-inline: .53rem; }
+  .fita-cassete { padding-inline: .61rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fita-bobina { animation: none; }
+}

@@ -1,0 +1,171 @@
+.project-team {
+  border-block: 1px solid #af9281;
+  background:
+    url('midia/grao.png'),
+    linear-gradient(128deg, transparent 0 74%, #a96e771a 74.1% 74.6%, #a96e771f 74.7%),
+    radial-gradient(ellipse at 21% 8%, #f4dfb96b, transparent 66%),
+    #e7c3a5;
+}
+
+.project-team .section-intro { margin-bottom: clamp(1.4rem, 3.5vw, 2.85rem); }
+.project-team .section-intro p:not(.eyebrow) { color: #583f37; }
+
+.team-list {
+  display: grid;
+  gap: clamp(1.1rem, 2.6vw, 2.3rem);
+}
+
+.team-profile {
+  --team-paper: #f3dfbc;
+  --team-edge: #a06d74;
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, .97fr) minmax(0, 1.03fr);
+  align-items: center;
+  gap: clamp(1.6rem, 5vw, 4.35rem);
+  width: min(100%, 67rem);
+  min-width: 0;
+  padding: clamp(1.25rem, 3.2vw, 2.8rem);
+  border: 1px solid #9c8173;
+  border-inline-start: .36rem solid var(--team-edge);
+  background:
+    repeating-linear-gradient(0deg, transparent 0 1.68rem, #8a685d13 1.69rem 1.74rem),
+    url('midia/grao.png'),
+    var(--team-paper);
+  box-shadow: .29rem .37rem 0 #ab80755e, 0 .76rem 1.8rem #533b3e26;
+}
+
+.team-profile--lucas {
+  --team-paper: #eed4c3;
+  --team-edge: #a1707e;
+}
+
+.team-profile--andre {
+  --team-paper: #e8dfbd;
+  --team-edge: #838970;
+}
+
+.team-photo {
+  position: relative;
+  isolation: isolate;
+  width: min(100%, 25rem);
+  min-width: 0;
+  margin-inline: auto;
+  padding: clamp(.48rem, 1.15vw, .75rem);
+  transform: rotate(-1.65deg);
+  border: 1px solid #ba9d83;
+  background: url('midia/grao.png'), #fff0d6;
+  box-shadow: .23rem .38rem .66rem #4d393b52;
+}
+
+.team-profile--lucas .team-photo { width: min(100%, 28rem); transform: rotate(1.1deg); }
+.team-profile--andre .team-photo { width: min(100%, 15.8rem); }
+
+.team-photo .tape {
+  z-index: 2;
+  top: -.58rem;
+  left: 37%;
+  width: min(49%, 5.7rem);
+  height: 1.22rem;
+  transform: rotate(-6deg);
+}
+
+.team-print {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid #af9076;
+  background: #d4b599;
+}
+
+.team-print:not(:disabled) { cursor: zoom-in; }
+.team-print:hover { border-color: #744b56; }
+.team-print:focus-visible { outline-color: #693f59; outline-offset: 3px; }
+
+.team-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* O recorte de 647 × 930 começa em (215, 245) na foto de 974 × 1309. */
+.team-profile--andre .team-print,
+.lightbox-photo:has(> img[src$='/andre-infancia.jpg']) {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 647 / 930;
+}
+
+.lightbox-photo:has(> img[src$='/andre-infancia.jpg']) {
+  width: min(calc(92vw - 1.5rem - 2px), calc(76vh * 647 / 930), 647px);
+  margin-inline: auto;
+}
+
+.team-profile--andre .team-print > img,
+.lightbox-photo > img[src$='/andre-infancia.jpg'] {
+  position: absolute;
+  top: calc(-100% * 245 / 930);
+  left: calc(-100% * 215 / 647);
+  width: calc(100% * 974 / 647);
+  max-width: none;
+  max-height: none;
+}
+
+.team-photo img,
+#foto-ampliada-img:is([src$='/franca-infancia.jpg'], [src$='/lucas-e-marilene.jpg'], [src$='/andre-infancia.jpg']) {
+  filter: sepia(.12) saturate(.88) contrast(.98) brightness(1.02);
+}
+
+.team-print::after {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 50% 43%, transparent 54%, #483d4a35 100%),
+    url('midia/grao.png');
+  opacity: .52;
+  pointer-events: none;
+  content: '';
+}
+
+.team-photo figcaption {
+  padding: .56rem .16rem .04rem;
+  color: #553c43;
+  text-align: center;
+  font: italic 550 clamp(.94rem, 1.65vw, 1.22rem)/1.25 var(--serif-italic);
+}
+
+.team-copy { min-width: 0; }
+.team-copy .eyebrow { color: #6b3e49; }
+.team-copy h3 {
+  margin: .36rem 0 .65rem;
+  color: #53323a;
+  font: 720 clamp(1.84rem, 4vw, 3.55rem)/1.07 var(--serif);
+}
+
+.team-copy > p:not(.eyebrow) {
+  max-width: 45ch;
+  color: #553b39;
+}
+
+.team-copy > p:not(.eyebrow) + p { margin-top: .68rem; }
+
+@media (min-width: 761px) {
+  .team-list .team-profile:nth-child(even) {
+    grid-template-columns: minmax(0, 1.03fr) minmax(0, .97fr);
+  }
+
+  .team-list .team-profile:nth-child(even) .team-photo { grid-column: 2; grid-row: 1; }
+  .team-list .team-profile:nth-child(even) .team-copy { grid-column: 1; grid-row: 1; }
+}
+
+@media (max-width: 760px) {
+  .team-profile { grid-template-columns: minmax(0, 1fr); gap: 1.65rem; }
+}
+
+@media (max-width: 24rem) {
+  .team-profile { padding-inline: .9rem; }
+  .team-photo { transform: rotate(-1deg); }
+  .team-profile--andre .team-photo { width: min(100%, 13rem); }
+}

@@ -1,0 +1,674 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e4b9b2">
+  <meta name="description" content="Abra o álbum de Marilene Samico, ouça as memórias da família e leve uma pergunta para a sua casa.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Histórias de Vovó — O álbum de Marilene Samico">
+  <meta property="og:description" content="Cartas antes do namoro, fotografias de família e uma pergunta para levar para casa.">
+  <title>Histórias de Vovó — O álbum de Marilene Samico</title>
+  <link rel="icon" href="midia/selo.png" type="image/png">
+  <link rel="stylesheet" href="estilo.css">
+  <link rel="stylesheet" href="capa.css">
+  <link rel="stylesheet" href="trilha.css">
+  <link rel="stylesheet" href="porta-cd.css">
+  <link rel="stylesheet" href="integrantes.css">
+  <link rel="stylesheet" href="redes.css">
+  <link rel="stylesheet" href="caderno.css">
+  <link rel="stylesheet" href="gravador-fitas.css">
+  <script src="album.js" defer></script>
+  <script src="trilha.js" defer></script>
+  <script src="capa.js" defer></script>
+  <script src="caderno.js" defer></script>
+  <script src="caderno-voz.js" defer></script>
+</head>
+<body>
+  <section class="capa-entrada" id="capa-do-album" aria-labelledby="titulo-capa" hidden>
+    <div class="capa-composicao">
+      <div class="capa-palco">
+        <div class="capa-livro">
+          <div class="capa-paginas" aria-hidden="true"></div>
+          <div class="capa-frente">
+            <div class="capa-miolo">
+              <div class="capa-titulo">
+                <h2 class="paper-heading" data-cutout id="titulo-capa">Histórias de Vovó</h2>
+                <p>O álbum da família Samico</p>
+              </div>
+              <figure class="capa-foto">
+                <img src="midia/lucas-e-marilene.jpg" alt="Lucas Samico criança ao lado de sua avó, Marilene" width="1599" height="996" fetchpriority="high">
+                <figcaption>Lucas e vó Marilene</figcaption>
+              </figure>
+              <div class="capa-controles">
+                <button class="capa-abrir" type="button">Abrir o álbum</button>
+                <button class="capa-ver-discos" id="trilha-ver" type="button">Ver os CDs</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <section class="trilha-estante" id="trilha-estante" aria-labelledby="trilha-titulo">
+        <p class="trilha-sobretitulo">Trilha do álbum</p>
+        <h3 class="paper-heading" data-cutout id="trilha-titulo">Escolha um CD</h3>
+        <p class="trilha-instrucao">Escolha um estojo pela lombada para ouvir o começo. Abra o álbum para continuar.</p>
+        <div class="trilha-porta-cd">
+          <fieldset class="trilha-discos">
+            <legend class="visually-hidden">Escolha a música do álbum</legend>
+            <div class="trilha-opcao" data-cor="mar" data-capa="midia/capa-tim-maia.jpg" data-edicao="Tim Maia · 1970" data-descricao-capa="Retrato de Tim Maia na capa do disco de 1970">
+              <input class="trilha-radio" type="radio" name="trilha" id="trilha-tim" value="midia/trilha-tim-maia.mp3">
+              <label class="trilha-caixa" for="trilha-tim">
+                <span class="trilha-encarte">
+                  <strong class="trilha-faixa">Azul da Cor do Mar</strong>
+                  <span class="trilha-artista">Tim Maia</span>
+                </span>
+              </label>
+            </div>
+            <div class="trilha-opcao" data-cor="vermelho" data-capa="midia/capa-beatles.jpg" data-edicao="Please Please Me · Edição estéreo remasterizada" data-descricao-capa="Os quatro Beatles olham para baixo de uma sacada na capa de Please Please Me">
+              <input class="trilha-radio" type="radio" name="trilha" id="trilha-beatles" value="midia/trilha-beatles.mp3">
+              <label class="trilha-caixa" for="trilha-beatles">
+                <span class="trilha-encarte">
+                  <strong class="trilha-faixa">Please Please Me</strong>
+                  <span class="trilha-artista">The Beatles</span>
+                </span>
+              </label>
+            </div>
+            <div class="trilha-opcao" data-cor="ouro" data-capa="midia/capa-reginaldo-rossi.jpg" data-edicao="A Raposa e as Uvas · 1982" data-descricao-capa="Retrato inclinado de Reginaldo Rossi sobre fundo bege na capa de A Raposa e as Uvas">
+              <input class="trilha-radio" type="radio" name="trilha" id="trilha-reginaldo" value="midia/trilha-reginaldo-rossi.mp3">
+              <label class="trilha-caixa" for="trilha-reginaldo">
+                <span class="trilha-encarte">
+                  <strong class="trilha-faixa">A Raposa e as Uvas</strong>
+                  <span class="trilha-artista">Reginaldo Rossi</span>
+                </span>
+              </label>
+            </div>
+            <div class="trilha-opcao" data-cor="oliva" data-capa="midia/capa-alceu-valenca.jpg" data-edicao="Sol e Chuva · 1997" data-descricao-capa="Alceu Valença usa um chapéu preto na capa do CD Sol e Chuva">
+              <input class="trilha-radio" type="radio" name="trilha" id="trilha-alceu" value="midia/trilha-alceu-valenca.mp3">
+              <label class="trilha-caixa" for="trilha-alceu">
+                <span class="trilha-encarte">
+                  <strong class="trilha-faixa">Girassol</strong>
+                  <span class="trilha-artista">Alceu Valença</span>
+                </span>
+              </label>
+            </div>
+            <div class="trilha-opcao" data-cor="lilas" data-capa="midia/capa-raul-seixas.jpg" data-edicao="O Dia em que a Terra Parou · 1977" data-descricao-capa="Ilustração de Raul Seixas de terno e óculos em uma paisagem desértica">
+              <input class="trilha-radio" type="radio" name="trilha" id="trilha-raul" value="midia/trilha-raul-seixas.mp3">
+              <label class="trilha-caixa" for="trilha-raul">
+                <span class="trilha-encarte">
+                  <strong class="trilha-faixa">Maluco Beleza</strong>
+                  <span class="trilha-artista">Raul Seixas</span>
+                </span>
+              </label>
+            </div>
+            <div class="trilha-opcao" data-cor="azul" data-capa="midia/capa-chico-buarque.jpg" data-edicao="Os Meus Amigos São um Barato · Nara Leão, 1977" data-descricao-capa="Imagem em tons de azul com o nome de Nara Leão em laranja na capa de Os Meus Amigos São um Barato">
+              <input class="trilha-radio" type="radio" name="trilha" id="trilha-chico" value="midia/trilha-chico-buarque.mp3">
+              <label class="trilha-caixa" for="trilha-chico">
+                <span class="trilha-encarte">
+                  <strong class="trilha-faixa">João e Maria</strong>
+                  <span class="trilha-artista">Chico Buarque</span>
+                </span>
+              </label>
+            </div>
+          </fieldset>
+        </div>
+        <figure class="trilha-revelada" id="trilha-revelada" hidden>
+          <div class="trilha-par">
+            <span class="trilha-estojo-aberto"><img class="trilha-capa-real" id="trilha-imagem" width="400" height="400" alt=""></span>
+            <span class="trilha-disco-solto" aria-hidden="true"><span class="trilha-disco-anel"></span></span>
+          </div>
+          <figcaption id="trilha-legenda"></figcaption>
+        </figure>
+        <p class="trilha-status" id="trilha-preparada" role="status">Você também pode abrir em silêncio.</p>
+        <div class="trilha-escolha-acoes">
+          <button class="trilha-abrir capa-abrir" type="button">Folhear o álbum</button>
+          <button class="trilha-silencio" id="trilha-sem-musica" type="button" hidden>Folhear em silêncio</button>
+        </div>
+      </section>
+    </div>
+  </section>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header" id="topo">
+    <div class="shell header-inner">
+      <a class="brand" href="#topo" aria-label="Histórias de Vovó, início"><span class="brand-mark" aria-hidden="true">✿</span><span class="paper-heading brand-title" data-cutout>Histórias de Vovó</span></a>
+      <nav aria-label="Navegação principal">
+        <a href="#historia">A história</a>
+        <a href="#album">O álbum</a>
+        <a href="#nas-redes">Nas redes</a>
+        <a href="#recife">Recife</a>
+        <a href="#equipe">Equipe</a>
+        <a class="nav-cta" href="#sua-vez">Faça o seu</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" aria-labelledby="titulo">
+      <div class="shell hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow hero-eyebrow"><span aria-hidden="true"></span> Puxe uma cadeira</p>
+          <h1 id="titulo">
+            <span class="visually-hidden">Histórias de Vovó</span>
+            <span class="collage" aria-hidden="true">
+              <span class="collage-word collage-word--historias">
+                <span class="cut-letter">H</span><span class="cut-letter">i</span><span class="cut-letter">S</span><span class="cut-letter">t</span><span class="cut-letter">ó</span><span class="cut-letter">R</span><span class="cut-letter">i</span><span class="cut-letter">a</span><span class="cut-letter">S</span>
+              </span>
+              <span class="collage-word collage-word--vovo">
+                <span class="cut-letter">de</span><span class="cut-letter">V</span><span class="cut-letter">o</span><span class="cut-letter">V</span><span class="cut-letter">ó</span>
+              </span>
+            </span>
+          </h1>
+          <p class="hero-name">O álbum de Marilene Samico</p>
+          <p class="hero-description">Lucas abre com você o álbum da avó. A conversa começa com as cartas que Marilene recebeu do avô dele antes de os dois namorarem.</p>
+          <div class="hero-actions">
+            <a class="button button-cream" href="#historia">Folhear com Lucas</a>
+            <button class="text-link hero-trilha" type="button" data-reopen-album data-focus-trilha hidden>Escolher um CD</button>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-backing" aria-hidden="true"></div>
+          <figure class="cover-print">
+            <span class="tape" aria-hidden="true"></span>
+            <img src="midia/lucas-e-marilene.jpg" alt="Lucas Samico criança ao lado de sua avó Marilene, com um cachorro branco entre os dois" width="1599" height="996" fetchpriority="high">
+            <figcaption><em>Lucas e vó Marilene</em><span>Acervo da família</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="story page-section" id="historia" aria-labelledby="titulo-historia">
+      <div class="shell story-layout">
+        <div class="story-copy">
+          <p class="eyebrow section-label">A história</p>
+          <h2 class="paper-heading" data-cutout id="titulo-historia">Antes do namoro, vieram as cartas.</h2>
+          <p>Marilene mostrava ao neto as cartas que o avô dele escrevia quando os dois ainda nem namoravam. Lucas já os conhecia como seus avós. As cartas ajudaram a imaginar como a história dos dois tinha começado.</p>
+          <p>Anos depois, ele volta a esse começo com uma pergunta para a avó. Quando foi que ela percebeu que aquela troca de cartas ia virar namoro?</p>
+          <a class="text-link" href="#memorias">Continuar pelas memórias de Marilene</a>
+        </div>
+        <aside class="letter" aria-labelledby="pergunta-historia">
+          <span class="tape letter-tape" aria-hidden="true"></span>
+          <p class="eyebrow">E na sua família?</p>
+          <h3 class="paper-heading paper-heading--ink" data-cutout id="pergunta-historia">Como vocês se conheceram?</h3>
+          <p>Experimente fazer essa pergunta a alguém da sua família e deixe a pessoa escolher por onde começar.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="memories page-section" id="memorias" aria-labelledby="titulo-memorias">
+      <div class="shell">
+        <div class="section-intro">
+          <p class="eyebrow section-label">Vó Marilene</p>
+          <h2 class="paper-heading" data-cutout id="titulo-memorias">Do Pina à mesa de casa</h2>
+        </div>
+
+        <article class="memory-page memory-page--pina" id="pina" aria-labelledby="titulo-pina">
+          <figure class="memory-print memory-portrait">
+            <span class="tape" aria-hidden="true"></span>
+            <button class="memory-photo" type="button" data-photo-lightbox="Retrato emoldurado" aria-label="Ampliar o retrato emoldurado">
+              <img src="midia/pina-retrato-emoldurado.jpg" alt="Retrato em cores de uma mulher em uma moldura escura" width="900" height="1600" loading="lazy">
+            </button>
+            <figcaption>Retrato emoldurado do acervo da família</figcaption>
+          </figure>
+          <div class="memory-copy">
+            <h3 class="paper-heading" data-cutout id="titulo-pina">O começo no Pina</h3>
+            <p>Marilene passou os primeiros anos da vida no Pina, no Recife. Aos 12, começou a trabalhar fazendo as unhas de clientes da elite recifense.</p>
+            <div class="memory-question">
+              <p class="eyebrow">E na sua família?</p>
+              <p>Qual foi o seu primeiro trabalho? O que você lembra daquela época?</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="memory-page memory-page--table" aria-labelledby="titulo-sabores">
+          <div class="memory-copy">
+            <h3 class="paper-heading" data-cutout id="titulo-sabores">Pizza de vó e sorvete</h3>
+            <p>Desde que Lucas era criança, Marilene faz uma pizza que tem o jeito dela. Ele adora essa receita.</p>
+            <p>E tem um gosto que os dois compartilham. Vó Marilene adora sorvete, e Lucas também.</p>
+            <div class="memory-question">
+              <p class="eyebrow">E na sua família?</p>
+              <p>Que comida alguém na sua família faz de um jeito que só essa pessoa sabe?</p>
+            </div>
+          </div>
+          <figure class="memory-print memory-pair">
+            <span class="tape" aria-hidden="true"></span>
+            <div class="memory-pair-images">
+              <button class="memory-photo memory-photo--main" type="button" data-photo-lightbox="O retrato na parede" aria-label="Ampliar o retrato da família na parede">
+                <img src="midia/familia-quadro.jpg" alt="Quadro escuro na parede com uma foto em preto e branco de dois adultos e uma criança" width="1600" height="900" loading="lazy">
+              </button>
+              <button class="memory-photo memory-photo--detail" type="button" data-photo-lightbox="O retrato por outro ângulo" aria-label="Ampliar o retrato da família por outro ângulo">
+                <img src="midia/familia-quadro-detalhe.jpg" alt="O mesmo quadro de família visto mais de frente" width="1600" height="900" loading="lazy">
+              </button>
+            </div>
+            <figcaption>O mesmo retrato de família, visto de dois ângulos</figcaption>
+          </figure>
+        </article>
+        <a class="text-link memory-next" href="#album">Folhear as próximas fotografias</a>
+      </div>
+    </section>
+
+    <section class="gallery page-section" id="album" aria-labelledby="titulo-album">
+      <div class="shell">
+        <div class="section-intro gallery-intro">
+          <p class="eyebrow section-label">O álbum</p>
+          <h2 class="paper-heading" data-cutout id="titulo-album">O que as fotos puxam da memória.</h2>
+          <p>Escolha uma foto como quem vira uma página junto com a família. Cada imagem abre uma conversa.</p>
+        </div>
+        <div class="album-book">
+          <div class="album-left">
+            <figure class="album-print">
+              <button class="photo-open" id="abrir-foto" type="button" aria-label="Ampliar foto do álbum">
+                <img id="foto-atual" src="midia/album.jpg" alt="Página de álbum antigo com o retrato de uma criança no colo em um jardim" width="371" height="207">
+              </button>
+              <figcaption><span>Acervo da família Samico</span><button class="text-link" id="ampliar-foto" type="button">Ampliar foto</button></figcaption>
+            </figure>
+          </div>
+          <div class="album-right">
+            <div class="album-copy" aria-live="polite" aria-atomic="true">
+              <p class="eyebrow album-count" id="foto-pagina">Foto 1 de 4</p>
+              <h3 class="paper-heading" data-cutout id="foto-titulo">Uma criança no jardim</h3>
+              <p id="foto-descricao">A página guarda uma foto de alguém com uma criança no colo e um cachorro por perto. No álbum, a data anotada indica março de 1975.</p>
+              <div class="album-question">
+                <span class="eyebrow">Uma pergunta para levar</span>
+                <p id="foto-pergunta">O que você lembra desse lugar?</p>
+              </div>
+            </div>
+            <div class="album-navigation" aria-label="Navegar pelas fotos">
+              <button class="small-button" id="foto-anterior" type="button" disabled>Anterior</button>
+              <button class="small-button" id="foto-proxima" type="button">Próxima</button>
+            </div>
+          </div>
+        </div>
+        <div class="thumbnails" id="seletor-fotos" role="group" aria-label="Escolher uma foto">
+          <button type="button" data-photo="0" aria-pressed="true"><img src="midia/album.jpg" alt=""><span>No jardim</span></button>
+          <button type="button" data-photo="1" aria-pressed="false"><img src="midia/fusca.jpg" alt=""><span>O Fusca</span></button>
+          <button type="button" data-photo="2" aria-pressed="false"><img src="midia/teclado.jpg" alt=""><span>Ao teclado</span></button>
+          <button type="button" data-photo="3" aria-pressed="false"><img src="midia/casal.jpg" alt=""><span>Um abraço</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="recordings page-section" id="gravacoes" aria-labelledby="titulo-gravacoes">
+      <div class="shell">
+        <div class="section-intro">
+          <p class="eyebrow section-label">Vozes do álbum</p>
+          <h2 class="paper-heading" data-cutout id="titulo-gravacoes">A família folheia junto.</h2>
+          <p>Nos registros, dá para acompanhar as mãos que viram as páginas e ouvir as lembranças que surgem quando a família reconhece uma foto.</p>
+        </div>
+        <div class="media-layout">
+          <figure class="video-card">
+            <video id="video-album" controls playsinline preload="none" poster="midia/video-2.jpg" aria-label="Assistir a O jardim, a música e o álbum">
+              <source src="midia/video-2.mp4" type="video/mp4">
+              Seu navegador não consegue reproduzir este vídeo.
+            </video>
+            <figcaption aria-live="polite"><strong class="paper-heading" data-cutout id="video-titulo">O jardim, a música e o álbum</strong><span id="video-descricao">O álbum passa pelo retrato no jardim e chega à foto do teclado.</span></figcaption>
+          </figure>
+          <div class="media-sidebar">
+            <div class="clip-list" id="seletor-videos" role="group" aria-label="Escolher um vídeo">
+              <button type="button" data-video="2" aria-pressed="true"><span class="play-mark" aria-hidden="true"></span><span>O jardim, a música e o álbum</span></button>
+              <button type="button" data-video="3" aria-pressed="false"><span class="play-mark" aria-hidden="true"></span><span>O Fusca do avô</span></button>
+              <button type="button" data-video="1" aria-pressed="false"><span class="play-mark" aria-hidden="true"></span><span>Folheando o álbum</span></button>
+              <button type="button" data-video="4" aria-pressed="false"><span class="play-mark" aria-hidden="true"></span><span>Fotos sobre a mesa</span></button>
+              <button type="button" data-video="5" aria-pressed="false"><span class="play-mark" aria-hidden="true"></span><span>Lembranças à beira-mar</span></button>
+              <button type="button" data-video="6" aria-pressed="false"><span class="play-mark" aria-hidden="true"></span><span>Retratos de família</span></button>
+            </div>
+            <div class="audio-note">
+              <div class="audio-heading">
+                <p class="eyebrow">Só para ouvir</p>
+                <h3 class="paper-heading" data-cutout>O Fusca do avô</h3>
+              </div>
+              <p id="audio-descricao">Áudio original do vídeo do Fusca (18 segundos).</p>
+              <button class="cd-button" id="controle-audio" type="button" aria-controls="audio-album" aria-describedby="audio-descricao" aria-label="Reproduzir o áudio do Fusca do avô" hidden>
+                <span class="cd-disc" aria-hidden="true"><span class="cd-label">Fusca do avô</span><span class="cd-inscription">Álbum Samico</span></span>
+                <span class="cd-action" aria-hidden="true"></span>
+              </button>
+              <p class="cd-status" id="audio-estado" role="status" hidden>Toque no CD para ouvir.</p>
+              <audio id="audio-album" controls preload="none" src="midia/fusca-audio.mp3" aria-label="Ouvir trecho sobre o Fusca do avô">Seu navegador não consegue reproduzir este áudio.</audio>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="redes page-section" id="nas-redes" aria-labelledby="titulo-redes">
+      <div class="shell">
+        <div class="redes-abertura">
+          <h2 class="paper-heading" data-cutout id="titulo-redes">O álbum nas redes</h2>
+          <div class="redes-perfis" role="group" aria-label="Perfis do projeto">
+            <a class="rede-perfil" href="https://www.instagram.com/histo_riasdevovo/" target="_blank" rel="noopener">
+              <strong>Instagram</strong>
+              <span>@histo_riasdevovo</span>
+              <span class="rede-seta" aria-hidden="true">↗</span>
+            </a>
+            <a class="rede-perfil rede-perfil--youtube" href="https://www.youtube.com/@diggo1719" target="_blank" rel="noopener">
+              <strong>YouTube</strong>
+              <span>@diggo1719</span>
+              <span class="rede-seta" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+        <div class="redes-recortes">
+          <article class="rede-recorte rede-recorte--cartas" aria-labelledby="rede-cartas-titulo">
+            <span class="tape rede-fita" aria-hidden="true"></span>
+            <header>
+              <p class="eyebrow rede-etiqueta">TikTok <span>· 0:53</span></p>
+              <h3 class="paper-heading" data-cutout id="rede-cartas-titulo">As cartas do meu avô</h3>
+              <p class="rede-sinopse">Lucas relembra as cartas que o avô escrevia para Marilene antes do namoro. Entre fotos do álbum, ele conta por que quer compartilhar as histórias que ainda ouve da avó.</p>
+            </header>
+            <video class="redes-video redes-video--vertical" controls playsinline preload="none" poster="midia/redes-cartas.jpg" aria-labelledby="rede-cartas-titulo">
+              <source src="midia/redes-cartas.mp4" type="video/mp4">
+              <a href="midia/redes-cartas.mp4">Abrir a cópia local do vídeo das cartas</a>
+            </video>
+          </article>
+          <article class="rede-recorte rede-recorte--podcast" aria-labelledby="rede-podcast-titulo">
+            <span class="tape rede-fita" aria-hidden="true"></span>
+            <header>
+              <p class="eyebrow rede-etiqueta">YouTube <span>· 4:01</span></p>
+              <h3 class="paper-heading" data-cutout id="rede-podcast-titulo">Podcast da família</h3>
+              <p class="rede-sinopse">A equipe apresenta o projeto, conversa sobre as fotos de família e fala da torcida de Marilene pelo Sport. No fim, Lucas volta às cartas e ao começo do romance dos avós.</p>
+            </header>
+            <video class="redes-video" controls playsinline preload="none" poster="midia/redes-podcast.jpg" aria-labelledby="rede-podcast-titulo">
+              <source src="midia/redes-podcast.mp4" type="video/mp4">
+              <a href="midia/redes-podcast.mp4">Abrir a cópia local do podcast</a>
+            </video>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="recife page-section" id="recife" aria-labelledby="titulo-recife">
+      <div class="shell">
+        <div class="section-intro recife-intro">
+          <p class="eyebrow section-label">Entre o álbum e a cidade</p>
+          <h2 class="paper-heading" data-cutout id="titulo-recife">Recife, ali por perto.</h2>
+          <p>Uma rua que a família tenta reconhecer e um time que muda o ritmo da conversa ajudam a encontrar o Recife nas lembranças de Marilene.</p>
+        </div>
+        <div class="recife-archive" aria-label="Fotos de acervo do Recife" role="group">
+          <figure class="archive-print">
+            <span class="tape archive-tape" aria-hidden="true"></span>
+            <button class="archive-photo-open" type="button" data-photo-lightbox="Boa Viagem vista do Pina, 2005" aria-label="Ampliar foto de Boa Viagem vista do Pina, 2005">
+              <img src="midia/recife-boa-viagem.jpg" width="1600" height="1200" alt="Telhados do Pina em primeiro plano e prédios altos de Boa Viagem ao fundo">
+            </button>
+            <figcaption>
+              <strong>Boa Viagem vista do Pina, 2005</strong>
+              <span>Patrick · <a href="https://commons.wikimedia.org/wiki/File:Recife-Boa-Viagem.jpg" target="_blank" rel="noopener">Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a></span>
+              <a class="text-link archive-story-link" href="#pina">Voltar aos primeiros anos de Marilene no Pina</a>
+            </figcaption>
+          </figure>
+          <figure class="archive-print archive-print--news">
+            <span class="tape archive-tape" aria-hidden="true"></span>
+            <button class="archive-photo-open" type="button" data-photo-lightbox="Ilha do Retiro, 1950" aria-label="Ampliar foto da Ilha do Retiro, 1950">
+              <img src="midia/recife-ilha-do-retiro.png" width="1278" height="425" alt="Fotografia de arquivo do estádio da Ilha do Retiro, no Recife, em 1950">
+            </button>
+            <figcaption>
+              <strong>Ilha do Retiro, 1950</strong>
+              <span>Diogenes Montenegro · <a href="https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_Ilha_do_Retiro_1950.png" target="_blank" rel="noopener">Hemeroteca Digital via Wikimedia Commons</a> · Domínio público no Brasil</span>
+            </figcaption>
+          </figure>
+        </div>
+        <div class="recife-stories">
+          <article class="recife-clipping">
+            <figure class="recife-print">
+              <span class="tape" aria-hidden="true"></span>
+              <img src="midia/fusca.jpg" alt="O Fusca do avô de Lucas em uma fotografia guardada no álbum" width="372" height="208">
+              <figcaption>O Fusca no álbum da família</figcaption>
+            </figure>
+            <h3 class="paper-heading" data-cutout>Será que era Boa Viagem?</h3>
+            <p>Quando a família vê a foto do Fusca do avô de Lucas, alguém se pergunta se a rua ficava em Boa Viagem. O lugar fica em aberto.</p>
+            <p>Nos anos 1950, o bairro passou a receber mais moradores permanentes. No fim da década, prédios mais altos, como o Acaiaca, já começavam a mudar a paisagem da orla.</p>
+            <p class="recife-source"><a href="https://www2.recife.pe.gov.br/sites/default/files/gestao_de_praias.pdf" target="_blank" rel="noopener">Prefeitura do Recife · Projeto Orla (PDF)</a></p>
+            <a class="text-link" href="#album" data-open-photo="1">Rever a foto no álbum</a>
+          </article>
+          <article class="recife-clipping">
+            <div class="game-ticket" aria-hidden="true"><span>Recife</span><em class="paper-heading" data-cutout>Dia de jogo</em></div>
+            <h3 class="paper-heading" data-cutout>Quando o Sport entra na conversa</h3>
+            <p>A família lembra como Marilene torce pelo Sport. Quando o jogo aperta, às vezes fica difícil continuar assistindo.</p>
+            <p>O clube foi fundado no Recife em 1905. Seu estádio, a Ilha do Retiro, foi inaugurado em 1937 e virou um ponto de encontro da torcida.</p>
+            <p class="recife-source"><a href="https://sportrecife.com.br/historia/" target="_blank" rel="noopener">Sport Club do Recife · História do clube</a></p>
+            <p class="recife-question">Se você pudesse contar um único jogo, qual seria?</p>
+          </article>
+        </div>
+        <aside class="city-note">
+          <div>
+            <h3 class="paper-heading paper-heading--ink" data-cutout>Que rua da sua família merece uma foto?</h3>
+            <p>Escolha uma imagem antiga e pergunte o que mudou ali. O acervo fotográfico do Museu da Cidade do Recife tem outras ruas e épocas para explorar.</p>
+          </div>
+          <a class="text-link" href="https://museudacidadedorecife.org/acervo/fotografia/" target="_blank" rel="noopener">Ver fotos do Recife</a>
+        </aside>
+        <a class="text-link olinda-jump" href="#olinda">Folhear o Carnaval em Olinda <span aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+
+    <section class="olinda page-section" id="olinda" aria-labelledby="titulo-olinda">
+      <div class="shell">
+        <div class="section-intro">
+          <h2 class="paper-heading" data-cutout id="titulo-olinda">Um Carnaval em Olinda</h2>
+        </div>
+        <div class="olinda-layout">
+          <article class="olinda-story" aria-labelledby="olinda-relato">
+            <h3 class="eyebrow section-label" id="olinda-relato">Relato de família</h3>
+            <p>Num Carnaval, a tia de Lucas chamou o sobrinho, vó Marilene e mais gente da família pra curtir a folia na casa dela, em Olinda.</p>
+            <p>O tio de Lucas conhecia Alceu Valença. Naquele dia, o cantor apareceu pra almoçar com ele. No meio da visita, bateu um aperto. Na versão que a família conta, Alceu teria preferido o mato à privada e feito as necessidades justo no quintal da tia.</p>
+            <aside class="memory-question">
+              <p class="eyebrow">E na sua família?</p>
+              <p>Que história de um almoço vocês contam até hoje?</p>
+            </aside>
+          </article>
+          <div class="olinda-archive" role="group" aria-labelledby="olinda-fotos">
+            <h3 class="eyebrow" id="olinda-fotos">Fotos da folia nas ruas</h3>
+            <div class="olinda-photos">
+              <figure class="archive-print">
+                <span class="tape archive-tape" aria-hidden="true"></span>
+                <button class="archive-photo-open" type="button" data-photo-lightbox="Folia nas ruas de Olinda, 2008" aria-label="Ampliar foto da folia nas ruas de Olinda em 2008">
+                  <img src="midia/olinda-carnaval.jpg" width="1600" height="1074" loading="lazy" alt="Foliões ocupam uma ladeira entre casarões de Olinda, sob faixas coloridas">
+                </button>
+                <figcaption>
+                  <strong>Folia nas ruas de Olinda, 2008</strong>
+                  <span>Antônio Cruz / Agência Brasil · Imagem redimensionada · <a href="https://commons.wikimedia.org/wiki/File:Carnaval_Olinda2.JPG" target="_blank" rel="noopener">Foto original</a> · <a href="https://creativecommons.org/licenses/by/3.0/br/deed.pt-br" target="_blank" rel="noopener">CC BY 3.0 Brasil</a></span>
+                </figcaption>
+              </figure>
+              <figure class="archive-print archive-print--news">
+                <span class="tape archive-tape" aria-hidden="true"></span>
+                <button class="archive-photo-open" type="button" data-photo-lightbox="Encontro dos Bonecos Gigantes, 2009" aria-label="Ampliar foto do Encontro dos Bonecos Gigantes de Olinda em 2009">
+                  <img src="midia/olinda-bonecos.jpg" width="1600" height="1079" loading="lazy" alt="Bonecos gigantes coloridos desfilam acima da multidão entre casarões de Olinda">
+                </button>
+                <figcaption>
+                  <strong>Encontro dos Bonecos Gigantes, 2009</strong>
+                  <span>Ádria de Souza / Prefeitura de Olinda · Imagem redimensionada · <a href="https://commons.wikimedia.org/wiki/File:Encontro_dos_bonecos_gigantes_(3308908321).jpg" target="_blank" rel="noopener">Foto original</a> · <a href="https://creativecommons.org/licenses/by/2.0/deed.pt-br" target="_blank" rel="noopener">CC BY 2.0</a></span>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="project-team page-section" id="equipe" aria-labelledby="titulo-equipe">
+      <div class="shell">
+        <div class="section-intro">
+          <p class="eyebrow section-label">Integrantes</p>
+          <h2 class="paper-heading" data-cutout id="titulo-equipe">Quem faz o projeto</h2>
+        </div>
+        <div class="team-list">
+          <article class="team-profile" aria-labelledby="nome-franca">
+            <figure class="team-photo">
+              <span class="tape" aria-hidden="true"></span>
+              <button class="team-print" type="button" data-photo-lightbox="França na infância" aria-label="Ampliar a foto de França">
+                <img src="midia/franca-infancia.jpg" alt="França na infância, de camiseta vermelha e gorro de Natal" width="640" height="480">
+              </button>
+              <figcaption>França na infância</figcaption>
+            </figure>
+            <div class="team-copy">
+              <h3 class="paper-heading" data-cutout id="nome-franca">França</h3>
+              <p>França ama fotografias e adorou participar de <em>Histórias de Vovó</em>. No projeto, olhar fotos de família é um jeito de começar uma conversa e ouvir o que cada pessoa lembra daquele dia.</p>
+            </div>
+          </article>
+          <article class="team-profile team-profile--lucas" aria-labelledby="nome-lucas">
+            <figure class="team-photo">
+              <span class="tape" aria-hidden="true"></span>
+              <button class="team-print" type="button" data-photo-lightbox="Lucas e vó Marilene" aria-label="Ampliar a foto de Lucas Samico">
+                <img src="midia/lucas-e-marilene.jpg" alt="Lucas Samico criança ao lado da avó Marilene, com um cachorro branco entre os dois" width="1599" height="996">
+              </button>
+              <figcaption>Lucas e vó Marilene</figcaption>
+            </figure>
+            <div class="team-copy">
+              <h3 class="paper-heading" data-cutout id="nome-lucas">Lucas Samico</h3>
+              <p>Lucas Samico gosta de música e é profundamente animalesco. É com ele que a gente abre o álbum da vó Marilene e folheia as memórias da família.</p>
+            </div>
+          </article>
+          <article class="team-profile team-profile--andre" aria-labelledby="nome-andre">
+            <figure class="team-photo">
+              <span class="tape" aria-hidden="true"></span>
+              <button class="team-print" type="button" data-photo-lightbox="André na infância" aria-label="Ampliar a foto de André">
+                <img src="midia/andre-infancia.jpg" alt="Uma foto impressa de André na infância, ao lado de outra criança diante de uma janela" width="974" height="1309">
+              </button>
+              <figcaption>André na infância</figcaption>
+            </figure>
+            <div class="team-copy">
+              <h3 class="paper-heading" data-cutout id="nome-andre">André</h3>
+              <p>André gosta de arte, de ouvir música e de assistir a filmes, séries e animes. Também lê mangás, HQs e alguns livros, e gosta de aprender com os outros.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="participate page-section" id="sua-vez" aria-labelledby="titulo-sua-vez">
+      <div class="shell participate-layout">
+        <div class="participate-copy">
+          <p class="eyebrow section-label">Agora é a sua vez</p>
+          <h2 class="paper-heading" data-cutout id="titulo-sua-vez">Faça um Histórias de Vovó você também.</h2>
+          <p>Chame sua avó, seu avô ou alguém querido. Abra uma foto antiga, puxe assunto com uma pergunta e guarde a história do jeito que vocês quiserem.</p>
+          <ol class="caderno-fluxo">
+            <li><strong>Puxe conversa.</strong> Escolha um tema e leve uma pergunta.</li>
+            <li><strong>Monte uma página.</strong> Escreva o que ouviu e coloque uma foto, se quiser.</li>
+            <li><strong>Guarde a lembrança.</strong> Volte para completar depois ou baixe a página.</li>
+          </ol>
+          <aside class="caderno-voz" aria-labelledby="voz-titulo">
+            <p class="eyebrow">Gravador de família</p>
+            <h3 class="paper-heading" data-cutout id="voz-titulo">Guarde a voz</h3>
+            <p>Pergunte se a pessoa quer ser gravada. Aperte Gravar quando a conversa começar.</p>
+            <div class="toca-fitas" id="gravador-fitas" data-estado="pronto">
+              <div class="toca-fitas-painel">
+                <span class="toca-fitas-luz" aria-hidden="true">REC</span>
+                <span class="toca-fitas-contador" id="voz-tempo" role="timer" aria-label="Tempo do gravador">00:00</span>
+              </div>
+              <div class="toca-fitas-janela" aria-hidden="true">
+                <div class="fita-cassete">
+                  <span class="fita-etiqueta">Fita de família</span>
+                  <div class="fita-miolo">
+                    <span class="fita-bobina"></span>
+                    <span class="fita-bobina"></span>
+                  </div>
+                </div>
+              </div>
+              <div class="toca-fitas-saida" aria-hidden="true"></div>
+              <div class="toca-fitas-botoes" role="group" aria-label="Controles do gravador">
+                <button class="toca-fitas-botao toca-fitas-botao--gravar" id="voz-gravar" type="button" aria-label="Gravar áudio"><span class="toca-fitas-icone" aria-hidden="true"></span><span>Gravar</span></button>
+                <button class="toca-fitas-botao toca-fitas-botao--parar" id="voz-parar" type="button" disabled><span class="toca-fitas-icone" aria-hidden="true"></span><span>Parar</span></button>
+                <button class="toca-fitas-botao toca-fitas-botao--ouvir" id="voz-ouvir" type="button" aria-label="Ouvir gravação" disabled><span class="toca-fitas-icone" aria-hidden="true"></span><span data-voz-ouvir-rotulo>Ouvir</span></button>
+              </div>
+            </div>
+            <div class="caderno-voz-acoes">
+              <a class="text-link" id="voz-baixar" download hidden>Baixar gravação</a>
+            </div>
+            <audio id="voz-previa" preload="metadata" hidden></audio>
+            <p class="notebook-status" id="voz-estado" role="status">A gravação fica nesta página. Baixe para guardar uma cópia.</p>
+          </aside>
+        </div>
+        <form class="notebook" id="caderno-form">
+          <span class="tape notebook-tape" aria-hidden="true"></span>
+          <div class="caderno-topo">
+            <div>
+              <p class="eyebrow">Caderno de lembranças</p>
+              <h3 class="paper-heading" data-cutout>Monte sua página</h3>
+            </div>
+            <button class="small-button" id="nova-lembranca" type="button">Nova página</button>
+          </div>
+          <div class="prompt-choices" id="seletor-perguntas" role="group" aria-label="Escolher tema da pergunta">
+            <button type="button" data-prompt="foto" aria-pressed="true">Foto</button>
+            <button type="button" data-prompt="amor" aria-pressed="false">Amor</button>
+            <button type="button" data-prompt="musica" aria-pressed="false">Música</button>
+            <button type="button" data-prompt="lugar" aria-pressed="false">Lugar</button>
+            <button type="button" data-prompt="sabores" aria-pressed="false">Sabores</button>
+            <button type="button" data-prompt="trabalho" aria-pressed="false">Trabalho</button>
+            <button type="button" data-prompt="anos2000" aria-pressed="false">Anos 2000</button>
+          </div>
+          <p id="pergunta-atual" class="notebook-prompt" aria-live="polite">Quem aparece nesta foto? O que você lembra daquele dia?</p>
+          <div class="caderno-pergunta-acoes">
+            <button class="small-button" id="outra-pergunta" type="button">Outra pergunta</button>
+            <button class="text-link" id="copiar-pergunta" type="button">Copiar pergunta</button>
+          </div>
+          <div class="caderno-dados">
+            <div><label for="lembranca-titulo">Título da lembrança</label><input id="lembranca-titulo" maxlength="100" placeholder="A pizza de vó"></div>
+            <div><label for="lembranca-pessoa">Quem contou</label><input id="lembranca-pessoa" maxlength="100" placeholder="Vó, tio, minha mãe…"></div>
+          </div>
+          <label for="anotacao">O que você quer guardar?</label>
+          <textarea id="anotacao" rows="5" maxlength="3000" placeholder="Escreva a história do jeito que você lembra…"></textarea>
+          <div class="caderno-foto">
+            <label for="lembranca-foto">Uma foto para guardar <span class="caderno-etiqueta">(opcional)</span></label>
+            <input id="lembranca-foto" type="file" accept="image/jpeg,image/png,image/webp,image/gif">
+            <figure class="caderno-foto-preview" id="lembranca-foto-preview" hidden>
+              <img id="lembranca-foto-imagem" alt="Foto escolhida para a lembrança">
+              <figcaption><button class="text-link" id="remover-foto" type="button">Remover foto da página</button></figcaption>
+            </figure>
+          </div>
+          <div class="notebook-actions">
+            <button class="button button-wine" id="guardar-anotacao" type="submit">Guardar página</button>
+            <button class="small-button" id="baixar-pagina" type="button">Baixar página</button>
+            <button class="text-link" id="baixar-anotacao" type="button">Baixar em texto</button>
+          </div>
+          <p class="notebook-status" id="estado-anotacao" role="status">As páginas guardadas ficam neste navegador.</p>
+        </form>
+        <section class="caderno-guardadas" aria-labelledby="titulo-guardadas">
+          <h3 class="paper-heading" data-cutout id="titulo-guardadas">Suas páginas guardadas</h3>
+          <p id="caderno-vazio">As histórias que você guardar aparecem aqui.</p>
+          <ul class="caderno-lista" id="caderno-lista" hidden></ul>
+        </section>
+        <template id="caderno-card-modelo">
+          <li class="caderno-card">
+            <div>
+              <p class="caderno-card-titulo"></p>
+              <p class="caderno-card-meta"></p>
+            </div>
+            <div class="caderno-card-acoes">
+              <button class="small-button" type="button" data-caderno-editar>Abrir página</button>
+              <button class="text-link" type="button" data-caderno-remover>Remover</button>
+            </div>
+          </li>
+        </template>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div>
+        <a class="brand" href="#topo"><span class="brand-mark" aria-hidden="true">✿</span><span class="paper-heading brand-title" data-cutout>Histórias de Vovó</span></a>
+        <p>Um projeto de Lucas Samico, André e Francisco.</p>
+        <p>Capas da trilha · <a href="https://immub.org/album/tim-maia?musica=azul+da+cor+do+mar" target="_blank" rel="noopener">Tim Maia, 1970</a> · <a href="https://music.apple.com/us/album/please-please-me-remastered/6818180340" target="_blank" rel="noopener">The Beatles, edição estéreo remasterizada</a> · <a href="https://immub.org/album/a-raposa-e-as-uvas" target="_blank" rel="noopener">Reginaldo Rossi, 1982</a> · <a href="https://immub.org/album/sol-e-chuva" target="_blank" rel="noopener">Sol e Chuva, 1997</a> · <a href="https://immub.org/album/o-dia-em-que-a-terra-parou" target="_blank" rel="noopener">O Dia em que a Terra Parou, 1977</a> · <a href="https://immub.org/album/os-meus-amigos-sao-um-barato" target="_blank" rel="noopener">Os Meus Amigos São um Barato, 1977</a></p>
+      </div>
+      <div class="footer-actions">
+        <a class="text-link" href="#topo">Voltar ao início</a>
+        <button class="text-link" type="button" data-reopen-album hidden>Rever a capa</button>
+      </div>
+    </div>
+  </footer>
+
+  <div class="trilha-player" id="trilha-player" role="region" aria-label="Controles da trilha do álbum" hidden>
+    <span class="trilha-player-disco" aria-hidden="true"></span>
+    <div class="trilha-player-info">
+      <strong id="trilha-agora"></strong>
+      <span id="trilha-player-status" role="status"></span>
+    </div>
+    <div class="trilha-player-acoes">
+      <button class="trilha-play" type="button" id="trilha-tocar" aria-controls="trilha-audio">Reproduzir</button>
+      <button class="trilha-troca" type="button" id="trilha-trocar" data-reopen-album data-focus-trilha>Trocar CD</button>
+    </div>
+  </div>
+  <audio id="trilha-audio" preload="none" hidden></audio>
+
+  <dialog class="lightbox" id="foto-ampliada" aria-labelledby="foto-ampliada-titulo">
+    <div class="lightbox-top"><strong id="foto-ampliada-titulo"></strong><button class="small-button" id="fechar-foto" type="button" autofocus>Fechar</button></div>
+    <div class="lightbox-photo"><img id="foto-ampliada-img" alt=""></div>
+  </dialog>
+</body>
+</html>
