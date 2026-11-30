@@ -59,7 +59,7 @@
 }
 
 .team-profile--lucas .team-photo { width: min(100%, 28rem); transform: rotate(1.1deg); }
-.team-profile--andre .team-photo { width: min(100%, 15.8rem); }
+:is(.team-profile--francisco, .team-profile--andre) .team-photo { width: min(100%, 15.8rem); }
 
 .team-photo .tape {
   z-index: 2;
@@ -114,7 +114,7 @@
 }
 
 .team-photo img,
-#foto-ampliada-img:is([src$='/franca-infancia.jpg'], [src$='/lucas-e-marilene.jpg'], [src$='/andre-infancia.jpg']) {
+#foto-ampliada-img:is([src$='/francisco-infancia.jpg'], [src$='/lucas-e-marilene.jpg'], [src$='/andre-infancia.jpg']) {
   filter: sepia(.12) saturate(.88) contrast(.98) brightness(1.02);
 }
 
@@ -167,5 +167,5 @@
 @media (max-width: 24rem) {
   .team-profile { padding-inline: .9rem; }
   .team-photo { transform: rotate(-1deg); }
-  .team-profile--andre .team-photo { width: min(100%, 13rem); }
+  :is(.team-profile--francisco, .team-profile--andre) .team-photo { width: min(100%, 13rem); }
 }
