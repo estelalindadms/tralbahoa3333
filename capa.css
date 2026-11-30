@@ -85,16 +85,16 @@ html.capa-visivel, html.capa-visivel body { overflow: hidden; }
   padding: .6rem;
   border: 1px solid #b3916c75;
   text-align: center;
-  visibility: hidden;
+  overflow: clip;
 }
 
-.capa-saindo .capa-folha { visibility: visible; }
+.capa-folha[hidden] { display: none; }
 .capa-folha h2 { margin: 0; font-size: clamp(1.35rem, 3.25vw, 2.75rem); }
 .capa-folha .paper-words { justify-content: center; }
 
 .capa-folha-foto {
   position: relative;
-  width: min(48%, 11rem);
+  width: min(42%, 8rem);
   padding: clamp(.21rem, .7vw, .48rem);
   transform: rotate(2.75deg);
   background: url('midia/grao.png'), #fff9e8;
