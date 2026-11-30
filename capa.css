@@ -75,6 +75,36 @@ html.capa-visivel, html.capa-visivel body { overflow: hidden; }
   content: '';
 }
 
+.capa-folha {
+  position: absolute;
+  inset: 7% 8% 8% 10%;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: clamp(.55rem, 1.65vw, 1.12rem);
+  padding: .6rem;
+  border: 1px solid #b3916c75;
+  text-align: center;
+  visibility: hidden;
+}
+
+.capa-saindo .capa-folha { visibility: visible; }
+.capa-folha h2 { margin: 0; font-size: clamp(1.35rem, 3.25vw, 2.75rem); }
+.capa-folha .paper-words { justify-content: center; }
+
+.capa-folha-foto {
+  position: relative;
+  width: min(48%, 11rem);
+  padding: clamp(.21rem, .7vw, .48rem);
+  transform: rotate(2.75deg);
+  background: url('midia/grao.png'), #fff9e8;
+  box-shadow: 0 .29rem .7rem #5c3c324d;
+}
+
+.capa-folha-foto .tape { width: 48%; height: .78rem; top: -.38rem; left: 27%; transform: rotate(-9deg); }
+.capa-folha-foto img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 53%; }
+.capa-folha-foto figcaption { padding-top: .21rem; color: #55373e; font: italic clamp(.8rem, 1.5vw, 1.14rem)/1.2 var(--serif-italic); }
+
 .capa-frente {
   position: relative;
   transform-origin: left center;
@@ -196,11 +226,11 @@ html.capa-visivel, html.capa-visivel body { overflow: hidden; }
 .capa-abrir:focus-visible { outline: 2px solid #fff1c6; outline-offset: .3rem; }
 .capa-abrir:active { transform: translateY(.1rem); box-shadow: none; }
 
-.capa-entrada.capa-saindo { pointer-events: none; animation: capa-revelar .92s both; }
+.capa-entrada.capa-saindo { pointer-events: none; animation: capa-revelar 1.95s both; }
 .capa-saindo .capa-frente { transform: rotateY(-174deg); }
 
 @keyframes capa-revelar {
-  0%, 65% { opacity: 1; }
+  0%, 84% { opacity: 1; }
   100% { opacity: 0; }
 }
 
@@ -216,5 +246,5 @@ html.capa-visivel, html.capa-visivel body { overflow: hidden; }
 
 @media (prefers-reduced-motion: reduce) {
   .capa-frente { transition: none; }
-  .capa-entrada.capa-saindo { animation: none; }
+  .capa-entrada.capa-saindo { animation-duration: 1ms; animation-delay: 1.25s; }
 }

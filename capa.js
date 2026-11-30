@@ -2,11 +2,11 @@
   const entrance = document.querySelector('#capa-do-album');
   const openButton = entrance?.querySelector('.capa-abrir');
   const front = entrance?.querySelector('.capa-miolo');
+  const leafTitle = entrance?.querySelector('#titulo-capa-folha');
   const main = document.querySelector('main');
   if (!entrance || !openButton || !front || !main) return;
 
   const root = document.documentElement;
-  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const reopenButtons = document.querySelectorAll('[data-reopen-album]');
   const silentButton = entrance.querySelector('#trilha-sem-musica');
   const mobileOpenButton = entrance.querySelector('.trilha-abrir');
@@ -80,13 +80,10 @@
   function openCover(mode) {
     if (entrance.hidden || entrance.classList.contains('capa-saindo')) return;
     document.dispatchEvent(new CustomEvent('album:abrindo', { detail: mode }));
-    if (reduceMotion.matches) {
-      finishOpening(true);
-      return;
-    }
-
+    entrance.scrollTo({ top: 0, behavior: 'instant' });
     entrance.classList.add('capa-saindo');
     openButton.setAttribute('aria-disabled', 'true');
+    leafTitle?.focus({ preventScroll: true });
     const opening = entrance.getAnimations?.().find((animation) => animation.animationName === 'capa-revelar');
     if (opening) {
       opening.finished.then(() => finishOpening(true), () => finishOpening(true));
