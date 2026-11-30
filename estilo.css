@@ -203,11 +203,32 @@ h2 em { color: var(--wine); font-weight: 400; }
 .memory-question { margin-top: 1.05rem; padding: .28rem .7rem; border-left: 2px solid #9e5267; }
 .memory-question .eyebrow { margin-bottom: .27rem; color: #6b3340; }
 .memory-question p + p { color: #513e35; font: italic 400 1.14rem/1.32 var(--serif-italic); }
+.memory-recipe-link { display: inline-block; margin-top: .55rem; }
 .memory-next { display: inline-block; margin-top: 1.55rem; }
 .archive-story-link { width: fit-content; font-size: .88rem; }
 
+.recipe-card {
+  position: relative;
+  width: min(100%, 63rem);
+  margin: clamp(2rem, 4.5vw, 3.6rem) auto 0;
+  padding: clamp(1.1rem, 3.8vw, 2.8rem);
+  scroll-margin-top: 1.4rem;
+  border: 1px solid #ac896b;
+  background: url('midia/grao.png'), repeating-linear-gradient(transparent 0 1.55rem, #8a57571d 1.55rem 1.61rem), #f3dfb9;
+  box-shadow: .25rem .36rem 0 #bd8b815c, 0 .65rem 1.5rem #63433335;
+}
+.recipe-card > .tape { top: -.68rem; right: 12%; width: 6rem; transform: rotate(7deg); }
+.recipe-card h3 { margin: 0 0 .55rem; font: 400 clamp(1.75rem, 3.6vw, 3.2rem)/1.05 var(--serif); }
+.recipe-name { font: italic 700 clamp(1.18rem, 2.15vw, 1.56rem)/1.35 var(--serif-italic); color: var(--wine-dark); }
+.recipe-body { display: grid; grid-template-columns: minmax(0, .88fr) minmax(0, 1.12fr); gap: clamp(1.15rem, 4vw, 3.25rem); margin-top: 1.05rem; }
+.recipe-body h4 { margin: 0 0 .35rem; color: var(--wine-dark); font: 700 1.16rem/1.2 var(--serif); }
+.recipe-body :is(ul, ol) { margin: 0; padding-inline-start: 1.2rem; }
+.recipe-body li + li { margin-top: .32rem; }
+.recipe-card .memory-question { margin-top: 1.45rem; }
+.recipe-card .memory-question .text-link { display: inline-block; margin-top: .4rem; }
+
 @media (max-width: 760px) {
-  .memory-page, .memory-page--table { grid-template-columns: minmax(0, 1fr); }
+  .memory-page, .memory-page--table, .recipe-body { grid-template-columns: minmax(0, 1fr); }
   .memory-page--pina .memory-copy { grid-row: 1; }
   .memory-pair { transform: none; }
 }
