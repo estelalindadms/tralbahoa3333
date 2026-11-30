@@ -114,7 +114,7 @@
 }
 
 .team-photo img,
-#foto-ampliada-img:is([src$='/francisco-infancia.jpg'], [src$='/lucas-e-marilene.jpg'], [src$='/andre-infancia.jpg']) {
+#foto-ampliada-img:is([src$='/franca-infancia.jpg'], [src$='/francisco-infancia.jpg'], [src$='/lucas-e-marilene.jpg'], [src$='/andre-infancia.jpg']) {
   filter: sepia(.12) saturate(.88) contrast(.98) brightness(1.02);
 }
 
